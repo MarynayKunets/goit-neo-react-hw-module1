@@ -1,0 +1,33 @@
+.table {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 18px;
+  color: #000;
+}
+
+.head {
+  background-color: #2a2a2a;
+  color: #fff;
+}
+
+.table th,
+.table td {
+  border: 1px solid #212121;
+  padding: 10px;
+  text-align: center;
+}
+
+.row:nth-child(even) {
+  background-color: #d3d3d3;
+}
+
+.row:nth-child(odd) {
+  background-color: #fff;
+}
+
+.table .type {
+  text-transform: capitalize;
+}
